@@ -3,7 +3,7 @@ const TRANS_AF = {
     tagline: "Eenvoudige verduidelikings oor Kunsmatige Intelligensie — geen tegniese agtergrond nodig nie",
     nav: {
       what:        "Wat is KI?",
-      everyday:    "AI in Daily Life",
+      everyday:    "KI in die Daaglikse Lewe",
       how:         "How AI Learns",
       safe:        "Is AI Safe?",
       fundamentals:"AI Fundamentals",
@@ -80,6 +80,126 @@ const TRANS_AF = {
           <strong>Die kort weergawe:</strong> KI is 'n rekenaarprogram wat opgelei is op enorme
           hoeveelhede inligting sodat dit vrae kan beantwoord, dinge kan herken, en met take kan help —
           sonder dat 'n mens elke enkele stap hoef te programmeer.
+        </p>
+      </div>
+    `
+    ,everyday: `
+      <div class="section-header">
+        <h1>KI wat jy waarskynlik elke dag gebruik</h1>
+        <p class="section-subtitle">
+          KI is nie iets uit 'n wetenskapfiksiefilm nie. Die kans is goed dat jy dit
+          al jare lank gebruik — jy het net nie geweet dit het 'n naam nie.
+        </p>
+      </div>
+
+      <div class="everyday-grid">
+
+        <div class="everyday-card">
+          <div class="everyday-icon">🗺️</div>
+          <h2>Google Maps &amp; GPS</h2>
+          <p>
+            Wanneer jy vir aanwysings vra en die program sê "daar is swaar verkeer op
+            die hoofpad, neem hierdie roete eerder" — dit is KI. Dit monitor verkeerspatrone
+            van miljoene bestuurders en bepaal die vinnigste roete vir jou.
+          </p>
+          <span class="badge">Jy het dit al gebruik!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">📧</div>
+          <h2>E-pos rommelposfilter</h2>
+          <p>
+            Het jy al opgemerk hoe verdagte e-posse oor lotery-wennings of nep-banke
+            direk na jou rommelposvouer gaan? KI lees inkomende e-posse en besluit
+            watter een soos gemors lyk voordat dit jou bereik.
+          </p>
+          <span class="badge">Jy het dit al gebruik!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">🎙️</div>
+          <h2>Stemassistente</h2>
+          <p>
+            Siri (iPhone), Google Assistent (Android) en Alexa (Amazon se toestel)
+            word almal deur KI aangedryf. Wanneer jy sê "Hey Siri, hoe is die weer
+            vandag?" — luister KI, verstaan jou woorde en vind die antwoord.
+          </p>
+          <span class="badge">Jy gebruik dit miskien!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">📺</div>
+          <h2>Netflix &amp; YouTube aanbevelings</h2>
+          <p>
+            Wanneer Netflix sê "Omdat jy dit gekyk het, sal jy dalk dit geniet" —
+            bestudeer KI wat jy graag het en stel meer van dieselfde voor. Dit leer
+            jou smaak oor tyd, net soos 'n vriend wat jou goed ken.
+          </p>
+          <span class="badge">Jy het dit al gebruik!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">📱</div>
+          <h2>Outokorreksie &amp; outovoltooiing</h2>
+          <p>
+            Wanneer jy 'n boodskap op jou foon tik en dit die volgende woord voorstel, of
+            "teh" na "the" korrigeer — dit is KI wat voorspel wat jy bedoel, gebaseer op
+            hoe miljoene ander mense skryf.
+          </p>
+          <span class="badge">Jy het dit al gebruik!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">📸</div>
+          <h2>Foto-herkenning</h2>
+          <p>
+            Wanneer jou foon foto's groepeer volgens die mense daarin — "Hier is al
+            jou foto's met kleinkinders" — het dit KI gebruik om gesigte te herken.
+            Google Fotos en Apple Fotos doen dit albei outomaties.
+          </p>
+          <span class="badge">Jy gebruik dit miskien!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">🏦</div>
+          <h2>Bankbedrogbeskerming</h2>
+          <p>
+            As jou bank al ooit gebel het om te vra "Het jy sopas hierdie aankoop gedoen?" —
+            het KI opgemerk dat die aankoop ongewoon lyk vir jou en 'n vlag gelig.
+            KI hou voortdurend tred met verdagte aktiwiteit om jou geld te beskerm.
+          </p>
+          <span class="badge">Dit werk vir jou!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">🌡️</div>
+          <h2>Weersvoorspellings</h2>
+          <p>
+            Moderne weersvoorspelling gebruik KI om data van satelliete,
+            weerstasies en oseaansensors wêreldwyd te ontleed. KI help om akkurater
+            te voorspel of jy môre 'n sambreel moet saambring.
+          </p>
+          <span class="badge">Jy het dit al gebruik!</span>
+        </div>
+
+        <div class="everyday-card">
+          <div class="everyday-icon">🩺</div>
+          <h2>Mediese skandering</h2>
+          <p>
+            KI help nou dokters om X-strale, skanderings en bloedtoetsresultate te lees. Dit kan
+            baie klein vroeë tekens van kanker of siekte herken wat 'n menslike oog dalk mis —
+            wat pasiënte 'n beter kans gee om probleme vroeg op te spoor.
+          </p>
+          <span class="badge">Dit help dokters!</span>
+        </div>
+
+      </div>
+
+      <div class="info-banner">
+        <span class="info-icon">💡</span>
+        <p>
+          <strong>Kernboodskap:</strong> KI is reeds deel van jou daaglikse lewe.
+          Dit werk meestal stil op die agtergrond en maak dinge geriefliker en veiliger.
         </p>
       </div>
     `
