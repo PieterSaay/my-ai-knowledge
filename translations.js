@@ -4,7 +4,7 @@ const TRANS_AF = {
     nav: {
       what:        "Wat is KI?",
       everyday:    "KI in die Daaglikse Lewe",
-      how:         "How AI Learns",
+      how:         "Hoe KI Leer",
       safe:        "Is AI Safe?",
       fundamentals:"AI Fundamentals",
       processflow: "Process Flow",
@@ -201,6 +201,104 @@ const TRANS_AF = {
           <strong>Kernboodskap:</strong> KI is reeds deel van jou daaglikse lewe.
           Dit werk meestal stil op die agtergrond en maak dinge geriefliker en veiliger.
         </p>
+      </div>
+    `
+    ,how: `
+      <div class="section-header">
+        <h1>Hoe leer KI eintlik?</h1>
+        <p class="section-subtitle">
+          Jy hoef nie die tegniese besonderhede te verstaan nie. Hier is 'n eenvoudige,
+          eerlike verduideliking van die basiese idee.
+        </p>
+      </div>
+
+      <div class="steps-container">
+
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h2>Versamel baie voorbeelde</h2>
+            <p>
+              Om KI te leer om katte te herken, wys jy dit miljoene foto's gemerk
+              "kat" en miljoene gemerk "nie 'n kat nie". Om dit te leer gesels, gee jy
+              dit biljoene geskrewe sinne uit boeke, webwerwe en artikels.
+            </p>
+            <div class="step-example">
+              <strong>Werklike voorbeeld:</strong> ChatGPT is opgelei op ongeveer die ekwivalent
+              van honderde miljoene boeke se teks.
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h2>Die KI raai en word reggehelp</h2>
+            <p>
+              Die KI kyk na 'n voorbeeld en maak 'n raaiskoot. As die raaiskoot verkeerd is,
+              word 'n klein aanpassing gemaak sodat dit die volgende keer beter kan doen. Dit
+              gebeur biljoene kere — en geleidelik word die KI baie beter.
+            </p>
+            <div class="step-example">
+              <strong>Vergelyking:</strong> Soos leer om 'n bal te gooi — jy gooi,
+              mis, stel effens aan, gooi weer, mis minder, en uiteindelik tref jy die teiken.
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h2>Dit stoor wat dit geleer het</h2>
+            <p>
+              Al daardie aanpassings word gestoor as biljoene getalle in die
+              rekenaar. Daardie getalle is die KI se "kennis" — sy manier om
+              patrone te herken wat dit al voorheen gesien het.
+            </p>
+            <div class="step-example">
+              <strong>Vergelyking:</strong> Soos 'n spons wat ondervinding absorbeer oor
+              tyd. Hoe meer dit leer, hoe beter is die antwoorde wat dit kan gee.
+            </div>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h2>Jy vra iets nuuts</h2>
+            <p>
+              Wanneer jy 'n vraag stel, gebruik die KI alles wat dit geleer het om
+              die mees nuttige antwoord moontlik te lewer. Dit soek nie dinge in reële tyd op
+              nie (tensy dit aan die internet gekoppel is) — dit put uit sy opleiding.
+            </p>
+            <div class="step-example">
+              <strong>Belangrik:</strong> Dit is hoekom KI soms verkeerd kan wees —
+              dit het nie dinge werklik beleef nie, dit het slegs uit teks of data geleer.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="types-section">
+        <h2 class="types-title">Drie tipes KI wat jy miskien van hoor</h2>
+        <div class="types-grid">
+          <div class="type-card">
+            <div class="type-icon">🎯</div>
+            <h3>Smal KI</h3>
+            <p>Doen <em>een spesifieke ding</em> baie goed — soos gesigte in foto's herken of tale vertaal. Dit is die mees algemene tipe vandag.</p>
+          </div>
+          <div class="type-card">
+            <div class="type-icon">💬</div>
+            <h3>Kletsbotte &amp; Assistente</h3>
+            <p>Programme soos ChatGPT, Siri en Alexa wat 'n gesprek kan voer en algemene vrae oor baie onderwerpe kan beantwoord.</p>
+          </div>
+          <div class="type-card">
+            <div class="type-icon">🚗</div>
+            <h3>Selfbesturende motors</h3>
+            <p>KI wat die pad dop hou, motors, tekens en voetgangers herken, en bestuursbesluite neem — word steeds ontwikkel en getoets.</p>
+          </div>
+        </div>
       </div>
     `
   }
